@@ -1,0 +1,36 @@
+version: "3.1"
+
+intents:
+- order_status
+- refund_request
+- payment_issue
+- login_issue
+- account_help
+- greet
+- goodbye
+- nlu_fallback
+
+responses:
+  utter_greet:
+    - text: "Hello! How can I assist you today?"
+
+  utter_order_status:
+    - text: "Please share your order ID. I will check the status for you."
+
+  utter_refund_request:
+    - text: "I can help with refunds. Please provide your order number."
+
+  utter_payment_issue:
+    - text: "Sorry for the inconvenience. Could you share transaction details?"
+
+  utter_login_issue:
+    - text: "Try resetting your password. Let me know if the issue persists."
+
+  utter_account_help:
+    - text: "Sure! Please tell me what issue you're facing with your account."
+
+  utter_goodbye:
+    - text: "Thanks for contacting support. Have a great day!"
+
+  utter_fallback:
+    - text: "I'm sorry, I didn’t understand that. Could you please rephrase?"
